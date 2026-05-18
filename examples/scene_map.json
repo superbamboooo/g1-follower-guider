@@ -1,0 +1,35 @@
+{
+  "site_name": "NYU Abu Dhabi indoor demonstration route",
+  "landmarks": [
+    {
+      "id": "atrium_glass_entry",
+      "name": "Atrium Glass Entry",
+      "aliases": ["atrium", "glass entry", "visitor orientation area"],
+      "description": "A tall glass entry area used as an open orientation point for visitors.",
+      "location_hint": "near the large glass wall and entry doors",
+      "semantic_tags": ["orientation", "visitor", "architecture", "tour"],
+      "knowledge_refs": ["P-001", "P-004", "P-005"],
+      "safety_notes": ["Keep walking paths clear near the doorway."]
+    },
+    {
+      "id": "lab_locker_area",
+      "name": "Lab Locker Area",
+      "aliases": ["lockers", "equipment lockers", "team lockers"],
+      "description": "A locker bank near the demonstration route, used as a physical reference point for project-team storage.",
+      "location_hint": "beside the corridor wall after the initial following segment",
+      "semantic_tags": ["storage", "access", "policy", "robotics-lab"],
+      "knowledge_refs": ["P-002", "P-004"],
+      "safety_notes": ["Do not open lockers or block access."]
+    },
+    {
+      "id": "fire_safety_point",
+      "name": "Fire Safety Point",
+      "aliases": ["fire extinguisher", "emergency equipment", "safety marker"],
+      "description": "A visible safety equipment point along the route.",
+      "location_hint": "near the red door and wall-mounted safety equipment",
+      "semantic_tags": ["safety", "emergency", "building"],
+      "knowledge_refs": ["P-003", "P-004"],
+      "safety_notes": ["Never stop in a way that blocks emergency equipment."]
+    }
+  ]
+}

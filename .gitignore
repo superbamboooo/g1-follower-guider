@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Keep the public repo lightweight.
+*.mov
+*.m4v
+*.avi
+*.mkv
+G1-Follower-Guider.mp4
