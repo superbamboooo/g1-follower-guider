@@ -6,7 +6,10 @@
 
 This project was completed at **NYU Abu Dhabi** as a research and demonstration project. It is not an official NYU Abu Dhabi product and is not a safety-certified robotics stack.
 
-[Watch the compressed demo preview](assets/video/g1-follower-guider-demo-preview.mp4)
+Demo media:
+
+- [Full-resolution original demo video on Google Drive](https://drive.google.com/file/d/17o6GBnNX9ccRVPjP1QvlN7hq6pZqkJC3/view?usp=sharing)
+- [Compressed repository preview](assets/video/g1-follower-guider-demo-preview.mp4)
 
 ## Demonstration Concept
 
@@ -15,7 +18,7 @@ The demo video shows two connected phases:
 1. **Human-led following and scene learning**: the robot follows a person through the environment while the person introduces physical facilities and contextual details.
 2. **Autonomous AI guidance**: after learning the scene, the robot uses its grounded scene memory and document knowledge base to answer visitor requests and introduce relevant facilities on its own.
 
-The original full-resolution demo video is `G1-Follower-Guider.mp4`. A repository-friendly compressed preview is included under `assets/video/`.
+The original full-resolution demo video is shared externally as `G1-Follower-Guider.mp4`. A repository-friendly compressed preview is included under `assets/video/`.
 
 ## AI Capabilities
 
