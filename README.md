@@ -31,25 +31,22 @@ The original full-resolution demo video is shared externally as `G1-Follower-Gui
 
 ## System Architecture
 
-```mermaid
-flowchart LR
-    A["Human-led walkthrough"] --> B["Follower controller"]
-    B --> C["Multimodal observations"]
-    C --> D["Scene memory"]
-    E["Facility documents"] --> F["Knowledge index"]
-    D --> G["Scene-document alignment"]
-    F --> G
-    G --> H["Visitor request understanding"]
-    H --> I["Tour planner"]
-    I --> J["Guide dialogue"]
-    J --> K["G1 autonomous narration"]
-```
+![G1 Follower Guider system architecture](assets/images/system_architecture.png)
+
+The architecture is organized as a closed-loop embodied AI pipeline:
+
+- **Acquisition layer**: the G1 follows a human host while recording synchronized visual, spatial, OCR, and speech observations.
+- **Scene-learning layer**: multimodal events are parsed into a structured scene memory graph with landmarks, aliases, route hints, and safety-local context.
+- **Grounding layer**: facility documents, policies, and site knowledge are indexed and aligned with observed physical places.
+- **Guidance-intelligence layer**: visitor intent, time budget, and interests drive retrieval-augmented tour planning and adaptive narration.
+- **Execution layer**: dialogue, route behavior, pauses, and gestures are sent to the G1 behavior layer under a dedicated safety supervisor.
 
 ## Repository Layout
 
 ```text
 assets/
   images/                    Demo frames extracted from the video
+  images/system_architecture.png  Professional system architecture diagram
   video/                     Compressed public demo preview
 docs/
   AI_TECHNICAL_NOTES.md      AI stack and model responsibilities
